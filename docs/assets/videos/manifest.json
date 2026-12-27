@@ -130,17 +130,17 @@
         "graspgenx"
       ],
       "title": "One prompt, 256 distinct episodes",
-      "description": "Codex-style chat: one prompt typed into Foundry, GENERATING, a preview card, a click to fullscreen, then 1 -> 2 -> 4 -> 8 -> 16 -> 256 cells: a 16 x 16 wall of 256 distinct all-modality SimReady episodes (AdaTempo x MimicGen x GraspGenX) playing together.",
+      "description": "Codex-style chat: one prompt typed into Foundry, GENERATING, a preview card, a click to fullscreen; the episode splits 2 -> 4 -> 8 -> 16 -> 256 and two 4-up beats isolate rhythm (AdaTempo) and path (MimicGen) before a 16 x 16 wall of 256 distinct all-modality SimReady episodes (27 scenes) and a closing Foundry card.",
       "width": 1920,
       "height": 1080,
       "fps": 30,
-      "duration_s": 17.0,
+      "duration_s": 17.5,
       "playback_speed": 1.0,
       "episodes": 256,
       "distinct_episodes": true,
       "scenes": 27,
       "crf": 18,
-      "bytes": 5788536
+      "bytes": 5277044
     }
   ]
 }
