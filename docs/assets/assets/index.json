@@ -1,0 +1,466 @@
+{
+  "schema": "foundry.showcase.assets.v1",
+  "count": 46,
+  "assets": [
+    {
+      "name": "food_beverage_can_b01",
+      "label": "beverage can",
+      "category": "beverage-can",
+      "video": "assets/assets/food_beverage_can_b01.mp4",
+      "poster": "assets/assets/food_beverage_can_b01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "paint_container_bottle_blue_a01",
+      "label": "blue paint bottle",
+      "category": "bottle",
+      "video": "assets/assets/paint_container_bottle_blue_a01.mp4",
+      "poster": "assets/assets/paint_container_bottle_blue_a01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "food_beverage_boxedDrink_a01",
+      "label": "boxed drink",
+      "category": "box",
+      "video": "assets/assets/food_beverage_boxedDrink_a01.mp4",
+      "poster": "assets/assets/food_beverage_boxedDrink_a01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "dishware_glass_8oz_a01",
+      "label": "8 oz glass",
+      "category": "glass",
+      "video": "assets/assets/dishware_glass_8oz_a01.mp4",
+      "poster": "assets/assets/dishware_glass_8oz_a01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "consumable_fuse_midi_white_a01",
+      "label": "white midi fuse",
+      "category": "fuse",
+      "video": "assets/assets/consumable_fuse_midi_white_a01.mp4",
+      "poster": "assets/assets/consumable_fuse_midi_white_a01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "handTool_socket_11_32in_b01",
+      "label": "socket 11/32 in",
+      "category": "socket",
+      "video": "assets/assets/handTool_socket_11_32in_b01.mp4",
+      "poster": "assets/assets/handTool_socket_11_32in_b01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "stationery_tacks_cork_a02",
+      "label": "cork tacks",
+      "category": "stationery",
+      "video": "assets/assets/stationery_tacks_cork_a02.mp4",
+      "poster": "assets/assets/stationery_tacks_cork_a02_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "food_produce_apple_b01",
+      "label": "apple",
+      "category": "fruit",
+      "video": "assets/assets/food_produce_apple_b01.mp4",
+      "poster": "assets/assets/food_produce_apple_b01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "food_can_tomatoSoup_a01",
+      "label": "tomato soup can",
+      "category": "food",
+      "video": "assets/assets/food_can_tomatoSoup_a01.mp4",
+      "poster": "assets/assets/food_can_tomatoSoup_a01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "hardware_bolt_m04_loose_a01",
+      "label": "loose m4 bolt",
+      "category": "other",
+      "video": "assets/assets/hardware_bolt_m04_loose_a01.mp4",
+      "poster": "assets/assets/hardware_bolt_m04_loose_a01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "food_beverage_can_c01",
+      "label": "beverage can",
+      "category": "beverage-can",
+      "video": "assets/assets/food_beverage_can_c01.mp4",
+      "poster": "assets/assets/food_beverage_can_c01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "food_beverage_boxedDrink_b01",
+      "label": "boxed drink",
+      "category": "box",
+      "video": "assets/assets/food_beverage_boxedDrink_b01.mp4",
+      "poster": "assets/assets/food_beverage_boxedDrink_b01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "handTool_socket_13_16in_a01",
+      "label": "socket 13/16 in",
+      "category": "socket",
+      "video": "assets/assets/handTool_socket_13_16in_a01.mp4",
+      "poster": "assets/assets/handTool_socket_13_16in_a01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "food_produce_apple_d01",
+      "label": "apple",
+      "category": "fruit",
+      "video": "assets/assets/food_produce_apple_d01.mp4",
+      "poster": "assets/assets/food_produce_apple_d01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "hardware_bolt_m04_tight_a01",
+      "label": "tight m4 bolt",
+      "category": "other",
+      "video": "assets/assets/hardware_bolt_m04_tight_a01.mp4",
+      "poster": "assets/assets/hardware_bolt_m04_tight_a01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "food_beverage_can_d01",
+      "label": "beverage can",
+      "category": "beverage-can",
+      "video": "assets/assets/food_beverage_can_d01.mp4",
+      "poster": "assets/assets/food_beverage_can_d01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "food_beverage_boxedDrink_c01",
+      "label": "boxed drink",
+      "category": "box",
+      "video": "assets/assets/food_beverage_boxedDrink_c01.mp4",
+      "poster": "assets/assets/food_beverage_boxedDrink_c01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "handTool_socket_1_2in_a01",
+      "label": "socket 1/2 in",
+      "category": "socket",
+      "video": "assets/assets/handTool_socket_1_2in_a01.mp4",
+      "poster": "assets/assets/handTool_socket_1_2in_a01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "food_produce_apple_e01",
+      "label": "apple",
+      "category": "fruit",
+      "video": "assets/assets/food_produce_apple_e01.mp4",
+      "poster": "assets/assets/food_produce_apple_e01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "hardware_gear_medium_a02",
+      "label": "medium gear",
+      "category": "other",
+      "video": "assets/assets/hardware_gear_medium_a02.mp4",
+      "poster": "assets/assets/hardware_gear_medium_a02_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "food_beverage_can_e01",
+      "label": "beverage can",
+      "category": "beverage-can",
+      "video": "assets/assets/food_beverage_can_e01.mp4",
+      "poster": "assets/assets/food_beverage_can_e01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "food_beverage_boxedDrink_e01",
+      "label": "boxed drink",
+      "category": "box",
+      "video": "assets/assets/food_beverage_boxedDrink_e01.mp4",
+      "poster": "assets/assets/food_beverage_boxedDrink_e01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "handTool_socket_5_16in_a01",
+      "label": "socket 5/16 in",
+      "category": "socket",
+      "video": "assets/assets/handTool_socket_5_16in_a01.mp4",
+      "poster": "assets/assets/handTool_socket_5_16in_a01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "food_produce_apple_g01",
+      "label": "apple",
+      "category": "fruit",
+      "video": "assets/assets/food_produce_apple_g01.mp4",
+      "poster": "assets/assets/food_produce_apple_g01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "toy_marble_a01",
+      "label": "marble",
+      "category": "other",
+      "video": "assets/assets/toy_marble_a01.mp4",
+      "poster": "assets/assets/toy_marble_a01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "food_beverage_can_g01",
+      "label": "beverage can",
+      "category": "beverage-can",
+      "video": "assets/assets/food_beverage_can_g01.mp4",
+      "poster": "assets/assets/food_beverage_can_g01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "handTool_socket_7_16in_b01",
+      "label": "socket 7/16 in",
+      "category": "socket",
+      "video": "assets/assets/handTool_socket_7_16in_b01.mp4",
+      "poster": "assets/assets/handTool_socket_7_16in_b01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "food_produce_garlic_a01",
+      "label": "garlic",
+      "category": "fruit",
+      "video": "assets/assets/food_produce_garlic_a01.mp4",
+      "poster": "assets/assets/food_produce_garlic_a01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "food_beverage_can_h01",
+      "label": "beverage can",
+      "category": "beverage-can",
+      "video": "assets/assets/food_beverage_can_h01.mp4",
+      "poster": "assets/assets/food_beverage_can_h01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "handTool_socket_9_16in_a01",
+      "label": "socket 9/16 in",
+      "category": "socket",
+      "video": "assets/assets/handTool_socket_9_16in_a01.mp4",
+      "poster": "assets/assets/handTool_socket_9_16in_a01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "food_produce_garlic_bulb_a01",
+      "label": "garlic bulb",
+      "category": "fruit",
+      "video": "assets/assets/food_produce_garlic_bulb_a01.mp4",
+      "poster": "assets/assets/food_produce_garlic_bulb_a01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "food_beverage_can_i01",
+      "label": "beverage can",
+      "category": "beverage-can",
+      "video": "assets/assets/food_beverage_can_i01.mp4",
+      "poster": "assets/assets/food_beverage_can_i01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "food_produce_mushroom_c01",
+      "label": "mushroom",
+      "category": "fruit",
+      "video": "assets/assets/food_produce_mushroom_c01.mp4",
+      "poster": "assets/assets/food_produce_mushroom_c01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "food_beverage_can_k01",
+      "label": "beverage can",
+      "category": "beverage-can",
+      "video": "assets/assets/food_beverage_can_k01.mp4",
+      "poster": "assets/assets/food_beverage_can_k01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "food_produce_mushroom_d01",
+      "label": "mushroom",
+      "category": "fruit",
+      "video": "assets/assets/food_produce_mushroom_d01.mp4",
+      "poster": "assets/assets/food_produce_mushroom_d01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "food_beverage_can_l01",
+      "label": "beverage can",
+      "category": "beverage-can",
+      "video": "assets/assets/food_beverage_can_l01.mp4",
+      "poster": "assets/assets/food_beverage_can_l01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "food_produce_peach_b01",
+      "label": "peach",
+      "category": "fruit",
+      "video": "assets/assets/food_produce_peach_b01.mp4",
+      "poster": "assets/assets/food_produce_peach_b01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "food_beverage_can_m01",
+      "label": "beverage can",
+      "category": "beverage-can",
+      "video": "assets/assets/food_beverage_can_m01.mp4",
+      "poster": "assets/assets/food_beverage_can_m01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "food_produce_tangerine_a01",
+      "label": "tangerine",
+      "category": "fruit",
+      "video": "assets/assets/food_produce_tangerine_a01.mp4",
+      "poster": "assets/assets/food_produce_tangerine_a01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "food_beverage_can_n01",
+      "label": "beverage can",
+      "category": "beverage-can",
+      "video": "assets/assets/food_beverage_can_n01.mp4",
+      "poster": "assets/assets/food_beverage_can_n01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "food_produce_tangerine_b01",
+      "label": "tangerine",
+      "category": "fruit",
+      "video": "assets/assets/food_produce_tangerine_b01.mp4",
+      "poster": "assets/assets/food_produce_tangerine_b01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "food_produce_tangerine_c01",
+      "label": "tangerine",
+      "category": "fruit",
+      "video": "assets/assets/food_produce_tangerine_c01.mp4",
+      "poster": "assets/assets/food_produce_tangerine_c01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "food_produce_tangerine_d01",
+      "label": "tangerine",
+      "category": "fruit",
+      "video": "assets/assets/food_produce_tangerine_d01.mp4",
+      "poster": "assets/assets/food_produce_tangerine_d01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "food_produce_tomato_b01",
+      "label": "tomato",
+      "category": "fruit",
+      "video": "assets/assets/food_produce_tomato_b01.mp4",
+      "poster": "assets/assets/food_produce_tomato_b01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "food_produce_tomato_c01",
+      "label": "tomato",
+      "category": "fruit",
+      "video": "assets/assets/food_produce_tomato_c01.mp4",
+      "poster": "assets/assets/food_produce_tomato_c01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    },
+    {
+      "name": "food_produce_tomato_d01",
+      "label": "tomato",
+      "category": "fruit",
+      "video": "assets/assets/food_produce_tomato_d01.mp4",
+      "poster": "assets/assets/food_produce_tomato_d01_poster.jpg",
+      "width": 400,
+      "height": 400,
+      "duration_s": 4.0
+    }
+  ]
+}
