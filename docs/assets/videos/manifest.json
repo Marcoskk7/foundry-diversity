@@ -129,18 +129,18 @@
         "mimicgen",
         "graspgenx"
       ],
-      "title": "One prompt, 1024 distinct episodes",
-      "description": "One prompt typed into Foundry, then 1 -> 2 -> 4 -> ... -> 1024 cells: a 32 x 32 wall of 1024 distinct all-modality SimReady episodes (AdaTempo x MimicGen x GraspGenX) playing together.",
+      "title": "One prompt, 256 distinct episodes",
+      "description": "Codex-style chat: one prompt typed into Foundry, GENERATING, a preview card, a click to fullscreen, then 1 -> 2 -> 4 -> 8 -> 16 -> 256 cells: a 16 x 16 wall of 256 distinct all-modality SimReady episodes (AdaTempo x MimicGen x GraspGenX) playing together.",
       "width": 1920,
       "height": 1080,
       "fps": 30,
-      "duration_s": 16.0,
+      "duration_s": 17.0,
       "playback_speed": 1.0,
-      "episodes": 1024,
+      "episodes": 256,
       "distinct_episodes": true,
       "scenes": 27,
-      "crf": 26,
-      "bytes": 6947085
+      "crf": 18,
+      "bytes": 5788536
     }
   ]
 }
