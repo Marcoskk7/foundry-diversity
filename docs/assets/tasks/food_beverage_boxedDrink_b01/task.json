@@ -1,0 +1,780 @@
+{
+  "id": "food_beverage_boxedDrink_b01",
+  "label": "boxed drink",
+  "instruction": "pick up the boxed drink and place it upright on the green target",
+  "asset": {
+    "id": "food_beverage_boxedDrink_b01",
+    "name": "food_beverage_boxedDrink_b01",
+    "label": "boxed drink",
+    "category": "box",
+    "mass_kg": 0.00962778553366661,
+    "bbox_size_m": [
+      0.04076424613595009,
+      0.04590757191181183,
+      0.10271221771836281
+    ],
+    "revision": "c87614185fef57102b9c9dc1d44b5fa7a2a5d844",
+    "source": {
+      "dataset": "nvidia/simready-assets",
+      "revision": "c87614185fef57102b9c9dc1d44b5fa7a2a5d844",
+      "license": "CC-BY-4.0",
+      "endpoint": "https://huggingface.co",
+      "publisher": "NVIDIA",
+      "bom_sha256": "72c459d91027834b95d5b720c1acb68ac00bfbb323c8c9192e9a51943de04c3a",
+      "packaging": {
+        "format_version": "1.0",
+        "package_id": "simready.hf.nvidia.simready-assets.food_beverage_boxedDrink_b01.2026.10.09_034034717958",
+        "license": "CC-BY-4.0",
+        "metadata": [
+          {
+            "name": "com.nvidia.simready.packaging.bom.json",
+            "hash": {
+              "sha256": "72c459d91027834b95d5b720c1acb68ac00bfbb323c8c9192e9a51943de04c3a"
+            }
+          }
+        ],
+        "content_hash": {
+          "sha256": "16cf0d47cdd7a0486766e62a951f28e878a84041052cbac2f001c67f2d099226"
+        },
+        "package_hash": {
+          "sha256": "5b35a1a6d4692178545fe5750fb0032d2c3ac7c75c018dc994937f402d85a846"
+        }
+      }
+    },
+    "physics_gate": {
+      "admitted": true
+    },
+    "drop_test": {
+      "passed": true,
+      "final_tilt_deg": 0.04698556749760359,
+      "final_z_m": 0.05131443637935951,
+      "rest_z_m": 0.051356108859181404
+    },
+    "has_textures": true,
+    "properties": {
+      "asset": "food_beverage_boxedDrink_b01",
+      "bbox_size_m": [
+        0.04076424613595009,
+        0.04590757191181183,
+        0.10271221771836281
+      ],
+      "collision": "MuJoCo convex hull of the authored visual mesh",
+      "com_m": [
+        -2.7818488888442516e-05,
+        2.6326975785195827e-05,
+        0.00044166482985019684
+      ],
+      "density_kg_m3": 689.0,
+      "dynamic_friction": 0.699999988079071,
+      "inertia_kg_m2": [
+        1.1552254363778047e-05,
+        1.1291537703073118e-05,
+        4.279013865016168e-06
+      ],
+      "mass_kg": 0.00962778553366661,
+      "mass_source_prim": "/RootNode/Geometry/sm_food_beverage_boxedDrink_b01_obj_00",
+      "mesh_prim": "/RootNode/Geometry/sm_food_beverage_boxedDrink_b01_obj_00/sm_food_beverage_boxedDrink_b01_mesh_00/sm_food_beverage_boxedDrink_b01_mesh_00",
+      "mesh_sha256": "19d9d02a353a9004d899acd0e2706991f821356775c3224a4498b93255e799fe",
+      "mesh_volume_m3": 0.00016509079335058735,
+      "principal_axes_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "radius_about_com_m": 0.056172806118780096,
+      "restitution": 0.4000000059604645,
+      "revision": "c87614185fef57102b9c9dc1d44b5fa7a2a5d844",
+      "rigid_body_prim": "/RootNode/Geometry/sm_food_beverage_boxedDrink_b01_obj_00",
+      "source_center_m": [
+        -0.0013099908828735352,
+        0.0010088365525007248,
+        0.051407014951109886
+      ],
+      "static_friction": 0.699999988079071,
+      "volume_represents_material": false,
+      "watertight": false,
+      "welded_watertight_diagnostic": true
+    },
+    "collection": {
+      "episodes": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "attempts_used": [
+        4,
+        1,
+        1,
+        2,
+        1
+      ],
+      "first_attempt_pass_rate": 0.6,
+      "mean_attempts": 1.8,
+      "judge_successes": 5,
+      "replay_max_error": 0.0
+    }
+  },
+  "fps": 25,
+  "playback_speed": 2.0,
+  "width": 480,
+  "height": 360,
+  "episodes_per_task": 5,
+  "episodes": [
+    {
+      "index": 1,
+      "video": "ep1.mp4",
+      "poster": "ep1_poster.jpg",
+      "seed": 0,
+      "steps": 740,
+      "frames": 185,
+      "fps": 25,
+      "duration_s": 7.4,
+      "width": 480,
+      "height": 360,
+      "bytes": 84988,
+      "poster_bytes": 22515,
+      "video_crf": 30,
+      "poster_quality": 82,
+      "poster_subsampling": 0,
+      "hud": [
+        "AdaTempo ×0.73–1.31",
+        "MimicGen recombined",
+        "GraspGenX conf 0.72"
+      ],
+      "diversity": {
+        "adatempo": {
+          "applied": true,
+          "speed_min": 0.73,
+          "speed_max": 1.3111111111111111,
+          "dwell_steps": 19,
+          "phase_speed": {
+            "approach": 0.73,
+            "descend": 1.0222222222222221,
+            "close": 0.9666666666666667,
+            "lift": 1.3111111111111111,
+            "transfer": 1.1,
+            "lower": 0.8444444444444444,
+            "release": 1.0,
+            "retreat": 0.8555555555555555,
+            "settle": 0.9
+          }
+        },
+        "mimicgen": {
+          "applied": true,
+          "pregrasp_height_m": 0.13480550052889667,
+          "approach_offset_m": 0.029058535240106015,
+          "lift_height_m": 0.09712555096830505,
+          "transfer_height_m": 0.1654391218107737,
+          "transfer_detour_m": 0.0445701537975355,
+          "noise_sigma_m": 0.002,
+          "noise_clip_m": 0.006
+        },
+        "graspgenx": {
+          "applied": true,
+          "confidence": 0.7162504196166992,
+          "pitch_deg": 86.6823499867333,
+          "pregrasp_offset_m": 0.1,
+          "n_candidates": 1000,
+          "n_validated": 12,
+          "tcp_position_m": [
+            0.2956961141712964,
+            0.05212024109438062,
+            0.09257963538169861
+          ],
+          "adaptive_step": 0,
+          "adaptive_config": {
+            "min_confidence": 0.7,
+            "min_pitch_deg": 80.0,
+            "min_toward": 0.3,
+            "max_radial_m": 0.03,
+            "max_abs_zrel_m": 0.065,
+            "pregrasp_offset_m": 0.1
+          }
+        }
+      },
+      "phase_names": [
+        "approach",
+        "descend",
+        "close",
+        "grasp_hold",
+        "lift",
+        "transfer",
+        "lower",
+        "release",
+        "retreat",
+        "settle"
+      ],
+      "checks": {
+        "faststart": true,
+        "probe": {
+          "codec": "h264",
+          "width": 480,
+          "height": 360,
+          "fps": "25/1",
+          "pix_fmt": "yuv420p",
+          "nb_frames": 185,
+          "duration_s": 7.4
+        },
+        "state_restore_max_error": 0.0,
+        "fk_max_error": 0.0,
+        "fk": [
+          {
+            "name": "scene.can_xy_m",
+            "error": 0.0
+          },
+          {
+            "name": "facts.final_can_position_m",
+            "error": 0.0
+          },
+          {
+            "name": "facts.final_can_quaternion_wxyz",
+            "error": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "video": "ep2.mp4",
+      "poster": "ep2_poster.jpg",
+      "seed": 1,
+      "steps": 740,
+      "frames": 185,
+      "fps": 25,
+      "duration_s": 7.4,
+      "width": 480,
+      "height": 360,
+      "bytes": 82138,
+      "poster_bytes": 22546,
+      "video_crf": 30,
+      "poster_quality": 82,
+      "poster_subsampling": 0,
+      "hud": [
+        "AdaTempo ×0.70–1.21",
+        "MimicGen recombined",
+        "GraspGenX conf 0.83"
+      ],
+      "diversity": {
+        "adatempo": {
+          "applied": true,
+          "speed_min": 0.7,
+          "speed_max": 1.2083333333333333,
+          "dwell_steps": 22,
+          "phase_speed": {
+            "approach": 0.77,
+            "descend": 1.1111111111111112,
+            "close": 1.0333333333333334,
+            "lift": 0.9888888888888889,
+            "transfer": 1.2083333333333333,
+            "lower": 0.9222222222222223,
+            "release": 1.1,
+            "retreat": 0.8,
+            "settle": 0.7
+          }
+        },
+        "mimicgen": {
+          "applied": true,
+          "pregrasp_height_m": 0.1229879020055555,
+          "approach_offset_m": 0.006022486397291864,
+          "lift_height_m": 0.12102278873004874,
+          "transfer_height_m": 0.11093863377275756,
+          "transfer_detour_m": 0.05072941984251202,
+          "noise_sigma_m": 0.002,
+          "noise_clip_m": 0.006
+        },
+        "graspgenx": {
+          "applied": true,
+          "confidence": 0.8272100687026978,
+          "pitch_deg": 88.56905534470548,
+          "pregrasp_offset_m": 0.1,
+          "n_candidates": 1000,
+          "n_validated": 12,
+          "tcp_position_m": [
+            0.2938118161726743,
+            0.09091274234000593,
+            0.062098835110664385
+          ],
+          "adaptive_step": 0,
+          "adaptive_config": {
+            "min_confidence": 0.7,
+            "min_pitch_deg": 80.0,
+            "min_toward": 0.3,
+            "max_radial_m": 0.03,
+            "max_abs_zrel_m": 0.065,
+            "pregrasp_offset_m": 0.1
+          }
+        }
+      },
+      "phase_names": [
+        "approach",
+        "descend",
+        "close",
+        "grasp_hold",
+        "lift",
+        "transfer",
+        "lower",
+        "release",
+        "retreat",
+        "settle"
+      ],
+      "checks": {
+        "faststart": true,
+        "probe": {
+          "codec": "h264",
+          "width": 480,
+          "height": 360,
+          "fps": "25/1",
+          "pix_fmt": "yuv420p",
+          "nb_frames": 185,
+          "duration_s": 7.4
+        },
+        "state_restore_max_error": 0.0,
+        "fk_max_error": 0.0,
+        "fk": [
+          {
+            "name": "scene.can_xy_m",
+            "error": 0.0
+          },
+          {
+            "name": "facts.final_can_position_m",
+            "error": 0.0
+          },
+          {
+            "name": "facts.final_can_quaternion_wxyz",
+            "error": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "video": "ep3.mp4",
+      "poster": "ep3_poster.jpg",
+      "seed": 2,
+      "steps": 740,
+      "frames": 185,
+      "fps": 25,
+      "duration_s": 7.4,
+      "width": 480,
+      "height": 360,
+      "bytes": 81934,
+      "poster_bytes": 22876,
+      "video_crf": 30,
+      "poster_quality": 82,
+      "poster_subsampling": 0,
+      "hud": [
+        "AdaTempo ×0.81–1.19",
+        "MimicGen recombined",
+        "GraspGenX conf 0.80"
+      ],
+      "diversity": {
+        "adatempo": {
+          "applied": true,
+          "speed_min": 0.8111111111111111,
+          "speed_max": 1.19,
+          "dwell_steps": 25,
+          "phase_speed": {
+            "approach": 1.19,
+            "descend": 0.8555555555555555,
+            "close": 0.8166666666666667,
+            "lift": 1.1333333333333333,
+            "transfer": 0.85,
+            "lower": 0.8111111111111111,
+            "release": 0.86,
+            "retreat": 1.0666666666666667,
+            "settle": 1.08
+          }
+        },
+        "mimicgen": {
+          "applied": true,
+          "pregrasp_height_m": 0.17645900714377197,
+          "approach_offset_m": 0.024917033254916288,
+          "lift_height_m": 0.07881286998018992,
+          "transfer_height_m": 0.14222155696901062,
+          "transfer_detour_m": 0.030526127276103328,
+          "noise_sigma_m": 0.002,
+          "noise_clip_m": 0.006
+        },
+        "graspgenx": {
+          "applied": true,
+          "confidence": 0.801068902015686,
+          "pitch_deg": 85.24411880545647,
+          "pregrasp_offset_m": 0.1,
+          "n_candidates": 1000,
+          "n_validated": 12,
+          "tcp_position_m": [
+            0.27497555119683964,
+            0.06476958848536014,
+            0.07863639056682586
+          ],
+          "adaptive_step": 0,
+          "adaptive_config": {
+            "min_confidence": 0.7,
+            "min_pitch_deg": 80.0,
+            "min_toward": 0.3,
+            "max_radial_m": 0.03,
+            "max_abs_zrel_m": 0.065,
+            "pregrasp_offset_m": 0.1
+          }
+        }
+      },
+      "phase_names": [
+        "approach",
+        "descend",
+        "close",
+        "grasp_hold",
+        "lift",
+        "transfer",
+        "lower",
+        "release",
+        "retreat",
+        "settle"
+      ],
+      "checks": {
+        "faststart": true,
+        "probe": {
+          "codec": "h264",
+          "width": 480,
+          "height": 360,
+          "fps": "25/1",
+          "pix_fmt": "yuv420p",
+          "nb_frames": 185,
+          "duration_s": 7.4
+        },
+        "state_restore_max_error": 0.0,
+        "fk_max_error": 0.0,
+        "fk": [
+          {
+            "name": "scene.can_xy_m",
+            "error": 0.0
+          },
+          {
+            "name": "facts.final_can_position_m",
+            "error": 0.0
+          },
+          {
+            "name": "facts.final_can_quaternion_wxyz",
+            "error": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "video": "ep4.mp4",
+      "poster": "ep4_poster.jpg",
+      "seed": 3,
+      "steps": 740,
+      "frames": 185,
+      "fps": 25,
+      "duration_s": 7.4,
+      "width": 480,
+      "height": 360,
+      "bytes": 82717,
+      "poster_bytes": 22699,
+      "video_crf": 30,
+      "poster_quality": 82,
+      "poster_subsampling": 0,
+      "hud": [
+        "AdaTempo ×0.81–1.27",
+        "MimicGen recombined",
+        "GraspGenX conf 0.94"
+      ],
+      "diversity": {
+        "adatempo": {
+          "applied": true,
+          "speed_min": 0.8111111111111111,
+          "speed_max": 1.2666666666666666,
+          "dwell_steps": 8,
+          "phase_speed": {
+            "approach": 1.15,
+            "descend": 0.9,
+            "close": 1.0333333333333334,
+            "lift": 1.2666666666666666,
+            "transfer": 1.0083333333333333,
+            "lower": 0.9,
+            "release": 0.88,
+            "retreat": 0.8111111111111111,
+            "settle": 0.82
+          }
+        },
+        "mimicgen": {
+          "applied": true,
+          "pregrasp_height_m": 0.14955785372025027,
+          "approach_offset_m": 0.003940401355514565,
+          "lift_height_m": 0.14839942868648526,
+          "transfer_height_m": 0.1376281635115196,
+          "transfer_detour_m": 0.008664930736699956,
+          "noise_sigma_m": 0.002,
+          "noise_clip_m": 0.006
+        },
+        "graspgenx": {
+          "applied": true,
+          "confidence": 0.9403113722801208,
+          "pitch_deg": 85.079880753272,
+          "pregrasp_offset_m": 0.1,
+          "n_candidates": 1000,
+          "n_validated": 12,
+          "tcp_position_m": [
+            0.2536998749151826,
+            0.051258097365498544,
+            0.06078076839447022
+          ],
+          "adaptive_step": 0,
+          "adaptive_config": {
+            "min_confidence": 0.7,
+            "min_pitch_deg": 80.0,
+            "min_toward": 0.3,
+            "max_radial_m": 0.03,
+            "max_abs_zrel_m": 0.065,
+            "pregrasp_offset_m": 0.1
+          }
+        }
+      },
+      "phase_names": [
+        "approach",
+        "descend",
+        "close",
+        "grasp_hold",
+        "lift",
+        "transfer",
+        "lower",
+        "release",
+        "retreat",
+        "settle"
+      ],
+      "checks": {
+        "faststart": true,
+        "probe": {
+          "codec": "h264",
+          "width": 480,
+          "height": 360,
+          "fps": "25/1",
+          "pix_fmt": "yuv420p",
+          "nb_frames": 185,
+          "duration_s": 7.4
+        },
+        "state_restore_max_error": 0.0,
+        "fk_max_error": 0.0,
+        "fk": [
+          {
+            "name": "scene.can_xy_m",
+            "error": 0.0
+          },
+          {
+            "name": "facts.final_can_position_m",
+            "error": 0.0
+          },
+          {
+            "name": "facts.final_can_quaternion_wxyz",
+            "error": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "video": "ep5.mp4",
+      "poster": "ep5_poster.jpg",
+      "seed": 4,
+      "steps": 740,
+      "frames": 185,
+      "fps": 25,
+      "duration_s": 7.4,
+      "width": 480,
+      "height": 360,
+      "bytes": 81744,
+      "poster_bytes": 22605,
+      "video_crf": 30,
+      "poster_quality": 82,
+      "poster_subsampling": 0,
+      "hud": [
+        "AdaTempo ×0.77–1.30",
+        "MimicGen recombined",
+        "GraspGenX conf 0.87"
+      ],
+      "diversity": {
+        "adatempo": {
+          "applied": true,
+          "speed_min": 0.7666666666666667,
+          "speed_max": 1.3,
+          "dwell_steps": 1,
+          "phase_speed": {
+            "approach": 1.3,
+            "descend": 1.0888888888888888,
+            "close": 1.1666666666666667,
+            "lift": 0.8444444444444444,
+            "transfer": 0.7666666666666667,
+            "lower": 0.9888888888888889,
+            "release": 0.98,
+            "retreat": 0.7777777777777778,
+            "settle": 1.3
+          }
+        },
+        "mimicgen": {
+          "applied": true,
+          "pregrasp_height_m": 0.09704334477598411,
+          "approach_offset_m": 0.02221942464813056,
+          "lift_height_m": 0.08975818613114481,
+          "transfer_height_m": 0.15452915991780486,
+          "transfer_detour_m": 0.04233120360490816,
+          "noise_sigma_m": 0.002,
+          "noise_clip_m": 0.006
+        },
+        "graspgenx": {
+          "applied": true,
+          "confidence": 0.8685142397880554,
+          "pitch_deg": 83.80976416231589,
+          "pregrasp_offset_m": 0.1,
+          "n_candidates": 1000,
+          "n_validated": 12,
+          "tcp_position_m": [
+            0.3259185285307467,
+            0.065369220264256,
+            0.07466440618038178
+          ],
+          "adaptive_step": 0,
+          "adaptive_config": {
+            "min_confidence": 0.7,
+            "min_pitch_deg": 80.0,
+            "min_toward": 0.3,
+            "max_radial_m": 0.03,
+            "max_abs_zrel_m": 0.065,
+            "pregrasp_offset_m": 0.1
+          }
+        }
+      },
+      "phase_names": [
+        "approach",
+        "descend",
+        "close",
+        "grasp_hold",
+        "lift",
+        "transfer",
+        "lower",
+        "release",
+        "retreat",
+        "settle"
+      ],
+      "checks": {
+        "faststart": true,
+        "probe": {
+          "codec": "h264",
+          "width": 480,
+          "height": 360,
+          "fps": "25/1",
+          "pix_fmt": "yuv420p",
+          "nb_frames": 185,
+          "duration_s": 7.4
+        },
+        "state_restore_max_error": 0.0,
+        "fk_max_error": 0.0,
+        "fk": [
+          {
+            "name": "scene.can_xy_m",
+            "error": 0.0
+          },
+          {
+            "name": "facts.final_can_position_m",
+            "error": 0.0
+          },
+          {
+            "name": "facts.final_can_quaternion_wxyz",
+            "error": 0.0
+          }
+        ]
+      }
+    }
+  ],
+  "diversity_summary": {
+    "episodes": 5,
+    "modalities": [
+      "adatempo",
+      "mimicgen",
+      "graspgenx"
+    ],
+    "adatempo": {
+      "episodes": 5,
+      "speed_min": 0.7,
+      "speed_max": 1.3111111111111111,
+      "dwell_steps": [
+        19,
+        22,
+        25,
+        8,
+        1
+      ],
+      "dwell_steps_mean": 15.0
+    },
+    "mimicgen": {
+      "episodes": 5,
+      "detour_m": [
+        0.0445701537975355,
+        0.05072941984251202,
+        0.030526127276103328,
+        0.008664930736699956,
+        0.04233120360490816
+      ],
+      "lift_height_m": [
+        0.09712555096830505,
+        0.12102278873004874,
+        0.07881286998018992,
+        0.14839942868648526,
+        0.08975818613114481
+      ],
+      "pregrasp_height_m": [
+        0.13480550052889667,
+        0.1229879020055555,
+        0.17645900714377197,
+        0.14955785372025027,
+        0.09704334477598411
+      ],
+      "transfer_height_m": [
+        0.1654391218107737,
+        0.11093863377275756,
+        0.14222155696901062,
+        0.1376281635115196,
+        0.15452915991780486
+      ],
+      "approach_offset_m": [
+        0.029058535240106015,
+        0.006022486397291864,
+        0.024917033254916288,
+        0.003940401355514565,
+        0.02221942464813056
+      ]
+    },
+    "graspgenx": {
+      "episodes": 5,
+      "confidence": [
+        0.7162504196166992,
+        0.8272100687026978,
+        0.801068902015686,
+        0.9403113722801208,
+        0.8685142397880554
+      ],
+      "confidence_mean": 0.8306710004806519,
+      "adaptive_steps": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "adaptive_config": {
+        "min_confidence": 0.7,
+        "min_pitch_deg": 80.0,
+        "min_toward": 0.3,
+        "max_radial_m": 0.03,
+        "max_abs_zrel_m": 0.065,
+        "pregrasp_offset_m": 0.1
+      }
+    }
+  },
+  "rendered_at": "2026-12-27T10:33:36+00:00",
+  "render_seconds": 29.43
+}

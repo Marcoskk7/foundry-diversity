@@ -119,6 +119,28 @@
       "fps": 25,
       "duration_s": 7.4,
       "playback_speed": 2.0
+    },
+    {
+      "name": "hero_1024",
+      "file": "hero_1024.mp4",
+      "poster": "hero_1024_poster.jpg",
+      "arms": [
+        "adatempo",
+        "mimicgen",
+        "graspgenx"
+      ],
+      "title": "One prompt, 1024 distinct episodes",
+      "description": "One prompt typed into Foundry, then 1 -> 2 -> 4 -> ... -> 1024 cells: a 32 x 32 wall of 1024 distinct all-modality SimReady episodes (AdaTempo x MimicGen x GraspGenX) playing together.",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_s": 16.0,
+      "playback_speed": 1.0,
+      "episodes": 1024,
+      "distinct_episodes": true,
+      "scenes": 27,
+      "crf": 26,
+      "bytes": 6947085
     }
   ]
 }
