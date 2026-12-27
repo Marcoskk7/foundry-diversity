@@ -1,0 +1,124 @@
+{
+  "seed": 139,
+  "fps": 25,
+  "playback_speed": 2.0,
+  "videos": [
+    {
+      "name": "hero_quad",
+      "file": "hero_quad.mp4",
+      "poster": "hero_quad_poster.jpg",
+      "arms": [
+        "baseline",
+        "adatempo",
+        "mimicgen",
+        "both"
+      ],
+      "seed": 139,
+      "title": "Same-seed four-arm comparison",
+      "description": "Same seed 139 for all four arms: baseline, +adatempo (phase retiming + grasp hold), +mimicgen (anchored path offsets + detour) and both, each with the same 740-step budget.",
+      "width": 1124,
+      "height": 888,
+      "fps": 25,
+      "duration_s": 7.4,
+      "playback_speed": 2.0
+    },
+    {
+      "name": "baseline_vs_adatempo",
+      "file": "baseline_vs_adatempo.mp4",
+      "poster": "baseline_vs_adatempo_poster.jpg",
+      "arms": [
+        "baseline",
+        "adatempo"
+      ],
+      "seed": 139,
+      "title": "Baseline vs +adatempo: phase retiming at a fixed 740-step budget",
+      "description": "Same 740-step budget, redistributed across phases (free ×0.62–1.13, contact ×0.75–0.92) plus a 24-step grasp hold after close; the playhead tracks the shared step clock.",
+      "width": 1124,
+      "height": 584,
+      "fps": 25,
+      "duration_s": 7.4,
+      "playback_speed": 2.0
+    },
+    {
+      "name": "baseline_vs_mimicgen",
+      "file": "baseline_vs_mimicgen.mp4",
+      "poster": "baseline_vs_mimicgen_poster.jpg",
+      "arms": [
+        "baseline",
+        "mimicgen"
+      ],
+      "seed": 139,
+      "title": "Baseline vs +mimicgen: anchored path-pattern diversity",
+      "description": "Same seed and timing; +mimicgen changes the pre-grasp height, approach offset, lift/transfer heights and adds a 7.3 cm transfer detour (midpoint reached around 4 s).",
+      "width": 1124,
+      "height": 508,
+      "fps": 25,
+      "duration_s": 7.4,
+      "playback_speed": 2.0
+    },
+    {
+      "name": "arm_baseline",
+      "file": "arm_baseline.mp4",
+      "poster": "arm_baseline_poster.jpg",
+      "arms": [
+        "baseline"
+      ],
+      "seed": 139,
+      "title": "Baseline arm (seed 139)",
+      "description": "Nominal scripted plan, 740 steps at 2× playback.",
+      "width": 560,
+      "height": 504,
+      "fps": 25,
+      "duration_s": 7.4,
+      "playback_speed": 2.0
+    },
+    {
+      "name": "arm_adatempo",
+      "file": "arm_adatempo.mp4",
+      "poster": "arm_adatempo_poster.jpg",
+      "arms": [
+        "adatempo"
+      ],
+      "seed": 139,
+      "title": "+adatempo arm (seed 139)",
+      "description": "Phase-relative tempo rescaling plus a 24-step grasp hold after close; total stays 740 steps.",
+      "width": 560,
+      "height": 504,
+      "fps": 25,
+      "duration_s": 7.4,
+      "playback_speed": 2.0
+    },
+    {
+      "name": "arm_mimicgen",
+      "file": "arm_mimicgen.mp4",
+      "poster": "arm_mimicgen_poster.jpg",
+      "arms": [
+        "mimicgen"
+      ],
+      "seed": 139,
+      "title": "+mimicgen arm (seed 139)",
+      "description": "Anchored waypoint offsets: higher pre-grasp, lateral approach offset and a 7.3 cm transfer detour.",
+      "width": 560,
+      "height": 504,
+      "fps": 25,
+      "duration_s": 7.4,
+      "playback_speed": 2.0
+    },
+    {
+      "name": "arm_both",
+      "file": "arm_both.mp4",
+      "poster": "arm_both_poster.jpg",
+      "arms": [
+        "both"
+      ],
+      "seed": 139,
+      "title": "both arm (seed 139)",
+      "description": "+mimicgen path and +adatempo timing composed on the same 740-step episode.",
+      "width": 560,
+      "height": 504,
+      "fps": 25,
+      "duration_s": 7.4,
+      "playback_speed": 2.0
+    }
+  ]
+}

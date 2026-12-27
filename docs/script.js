@@ -1,0 +1,271 @@
+/* Foundry project page — progressive enhancements only. */
+(() => {
+  "use strict";
+
+  const PLAY_ICON =
+    '<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11.14-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14Z"/></svg>';
+
+  /* Videos: show a clear "coming soon" state when a file is absent and
+     match the frame aspect ratio to the video once metadata is available. */
+  function initVideos() {
+    document.querySelectorAll(".video-frame").forEach((frame) => {
+      const video = frame.querySelector("video");
+      if (!video) return;
+
+      const markMissing = () => {
+        if (frame.classList.contains("is-missing")) return;
+        frame.classList.add("is-missing");
+
+        const source = video.querySelector("source");
+        const src =
+          (source && source.getAttribute("src")) ||
+          video.getAttribute("src") ||
+          "";
+        const fileName = src.split("/").pop() || "video";
+
+        const overlay = document.createElement("div");
+        overlay.className = "video-missing";
+        overlay.dataset.dynamic = "true";
+
+        const icon = document.createElement("span");
+        icon.className = "video-missing-icon";
+        icon.setAttribute("aria-hidden", "true");
+        icon.innerHTML = PLAY_ICON;
+
+        const label = document.createElement("strong");
+        label.textContent = "Video coming soon";
+
+        const file = document.createElement("span");
+        file.className = "video-missing-file";
+        file.textContent = fileName;
+
+        overlay.append(icon, label, file);
+        frame.appendChild(overlay);
+      };
+
+      const clearMissing = () => {
+        frame.classList.remove("is-missing");
+        frame
+          .querySelectorAll('.video-missing[data-dynamic="true"]')
+          .forEach((overlay) => overlay.remove());
+      };
+
+      video.addEventListener("loadedmetadata", () => {
+        clearMissing();
+        if (video.videoWidth > 0 && video.videoHeight > 0) {
+          frame.style.aspectRatio = `${video.videoWidth} / ${video.videoHeight}`;
+        }
+      });
+      video.addEventListener("error", markMissing);
+      video.querySelectorAll("source").forEach((source) => {
+        source.addEventListener("error", markMissing);
+      });
+
+      const check = () => {
+        if (video.readyState >= 1) return;
+        if (
+          video.error ||
+          video.networkState === HTMLMediaElement.NETWORK_NO_SOURCE
+        ) {
+          markMissing();
+        }
+      };
+
+      check();
+      window.setTimeout(check, 1200);
+    });
+  }
+
+  /* BibTeX: copy to clipboard, with a text-selection fallback. */
+  function initCopyButton() {
+    const button = document.querySelector("[data-copy-target]");
+    if (!button) return;
+    const target = document.getElementById(button.dataset.copyTarget);
+    if (!target) return;
+
+    const resetLabel = () => {
+      button.textContent = "Copy";
+    };
+
+    const selectTarget = () => {
+      const selection = window.getSelection();
+      if (!selection) return;
+      const range = document.createRange();
+      range.selectNodeContents(target);
+      selection.removeAllRanges();
+      selection.addRange(range);
+    };
+
+    button.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(target.innerText);
+        button.textContent = "Copied";
+      } catch (error) {
+        selectTarget();
+        button.textContent = "Selected";
+      }
+      window.setTimeout(resetLabel, 1800);
+    });
+  }
+
+  /* Optional manifest.json: fills seed / description lines when present. */
+  function normalizeManifest(data) {
+    if (!data) return [];
+    if (Array.isArray(data)) {
+      return data.filter((item) => item && typeof item === "object");
+    }
+    const containers = [
+      data.videos,
+      data.clips,
+      data.items,
+      data.files,
+      data.entries,
+    ];
+    for (const container of containers) {
+      if (Array.isArray(container)) {
+        return container.filter((item) => item && typeof item === "object");
+      }
+      if (container && typeof container === "object") {
+        return Object.entries(container).map(([id, value]) =>
+          value && typeof value === "object"
+            ? { id, ...value }
+            : { id, src: value }
+        );
+      }
+    }
+    return Object.entries(data)
+      .filter(([, value]) => value && typeof value === "object")
+      .map(([id, value]) => ({ id, ...value }));
+  }
+
+  function entryKeys(entry) {
+    const keys = new Set();
+    ["id", "name", "key", "video", "file", "filename", "src", "path"].forEach(
+      (field) => {
+        const value = entry[field];
+        if (typeof value !== "string" || !value.trim()) return;
+        const trimmed = value.trim();
+        const base = trimmed
+          .split(/[\\/]/)
+          .pop()
+          .replace(/\.(mp4|webm|mov|m4v)$/i, "");
+        keys.add(base);
+        keys.add(trimmed);
+      }
+    );
+    return keys;
+  }
+
+  function formatSeed(value) {
+    if (value == null || value === "") return "";
+    if (typeof value !== "object") return `seed ${value}`;
+    const pairs = Object.entries(value).filter(
+      ([, v]) => typeof v === "string" || typeof v === "number"
+    );
+    if (!pairs.length) return "";
+    const unique = [...new Set(pairs.map(([, v]) => String(v)))];
+    if (unique.length === 1) return `seed ${unique[0]}`;
+    return pairs.map(([k, v]) => `${k} seed ${v}`).join(" · ");
+  }
+
+  function describeEntry(entry) {
+    const parts = [];
+    const rawDescription = entry.description ?? entry.caption ?? entry.note;
+    const description =
+      typeof rawDescription === "string" ? rawDescription.trim() : "";
+    const seedPattern = (value) =>
+      new RegExp(`\\b${String(value).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`);
+
+    const baselineSeed = entry.baseline_seed ?? entry.baselineSeed;
+    const variantSeed = entry.variant_seed ?? entry.variantSeed;
+    const seed =
+      entry.seed ??
+      entry.scenario_seed ??
+      entry.task_seed ??
+      entry.demo_seed ??
+      entry.seed_id;
+
+    if (baselineSeed != null && variantSeed != null) {
+      if (String(baselineSeed) === String(variantSeed)) {
+        if (!description || !seedPattern(baselineSeed).test(description)) {
+          parts.push(`Scenario seed ${baselineSeed}`);
+        }
+      } else {
+        parts.push(`Baseline seed ${baselineSeed} · variant seed ${variantSeed}`);
+      }
+    } else if (seed != null && seed !== "") {
+      const formatted = formatSeed(seed);
+      const compactSeed =
+        typeof seed === "object"
+          ? [...new Set(Object.values(seed).map(String))].join(",")
+          : String(seed);
+      if (
+        formatted &&
+        (!description || !seedPattern(compactSeed).test(description))
+      ) {
+        parts.push(`Scenario ${formatted}`);
+      }
+    }
+
+    const trainSeed = entry.train_seed ?? entry.trainSeed;
+    if (trainSeed != null && trainSeed !== "" && trainSeed !== seed) {
+      parts.push(`Training seed ${trainSeed}`);
+    }
+
+    const heldOutSeed = entry.held_out_seed ?? entry.heldOutSeed;
+    if (heldOutSeed != null && heldOutSeed !== "") {
+      parts.push(`Held-out seed ${heldOutSeed}`);
+    }
+
+    if (description) {
+      parts.push(description);
+    }
+
+    return parts.join(" · ");
+  }
+
+  async function initManifest() {
+    const targets = document.querySelectorAll("[data-video-id]");
+    if (!targets.length) return;
+
+    let data;
+    try {
+      const response = await fetch("assets/videos/manifest.json", {
+        cache: "no-store",
+      });
+      if (!response.ok) return;
+      data = await response.json();
+    } catch (error) {
+      return; // Optional file: ignore when absent or opened via file://.
+    }
+
+    const byKey = new Map();
+    normalizeManifest(data).forEach((entry) => {
+      const text = describeEntry(entry);
+      if (!text) return;
+      entryKeys(entry).forEach((key) => byKey.set(key, text));
+    });
+
+    targets.forEach((target) => {
+      const text = byKey.get(target.dataset.videoId);
+      if (!text) return;
+      target.textContent = text;
+      target.hidden = false;
+    });
+  }
+
+  /* Respect reduced-motion preferences: keep the hero video paused. */
+  function initMotionPreference() {
+    const query = window.matchMedia("(prefers-reduced-motion: reduce)");
+    if (!query.matches) return;
+    document.querySelectorAll("video[autoplay]").forEach((video) => {
+      video.removeAttribute("autoplay");
+      video.pause();
+    });
+  }
+
+  initVideos();
+  initCopyButton();
+  initManifest();
+  initMotionPreference();
+})();

@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--
+    ============================================================
+    PROJECT TITLE — edit in three places in this file:
+      1. <title>
+      2. <meta property="og:title">
+      3. <h1 id="project-title"> below
+    Current title: Foundry: A Diversity-Aware Data Flywheel for Robot Manipulation
+    ============================================================
+  -->
+  <title>Foundry: A Diversity-Aware Data Flywheel for Robot Manipulation</title>
+  <meta name="description" content="Project page for Foundry, a simulation-only data flywheel for robot manipulation studying rhythm, motion-pattern, and grasp-pose diversity in scripted MuJoCo demonstration generation.">
+  <meta property="og:title" content="Foundry: A Diversity-Aware Data Flywheel for Robot Manipulation">
+  <meta property="og:description" content="A four-arm ablation on airbot-can with rhythm, motion-pattern, and grasp-pose diversity for scripted MuJoCo demonstrations.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0b7c83">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b7c83'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='36' font-weight='700' text-anchor='middle' fill='white'%3EF%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="hero">
+    <div class="container hero-inner">
+      <h1 class="hero-title" id="project-title"><span class="title-mark">Foundry</span>: A Diversity-Aware Data Flywheel for Robot Manipulation</h1>
+
+      <p class="authors" aria-label="Authors">
+        <span class="author">Ziheng Wang<sup class="author-mark" aria-label="Equal contribution">*</sup></span><span class="author-sep" aria-hidden="true">,</span>
+        <span class="author">Ao Zhang<sup class="author-mark" aria-label="Equal contribution">*</sup></span><span class="author-sep" aria-hidden="true">,</span>
+        <span class="author">Ziming Li</span><span class="author-sep" aria-hidden="true">,</span>
+        <span class="author"><a href="https://cde.nus.edu.sg/ece/staff/fan-shi" target="_blank" rel="noopener noreferrer">Fan Shi</a><sup class="author-mark" aria-label="Corresponding author">†</sup></span>
+      </p>
+
+      <p class="affiliation">National University of Singapore</p>
+      <p class="author-notes">
+        <span>* Equal contribution</span>
+        <span class="dot-sep" aria-hidden="true">·</span>
+        <span>† Corresponding author</span>
+      </p>
+
+      <div class="hero-actions" aria-label="Project links">
+        <a class="btn btn-primary" href="https://github.com/Marcoskk7/robotics-antigravity-plugin" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.18-1.49 3.14-1.18 3.14-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+          <span>Code</span>
+        </a>
+        <span class="btn btn-ghost is-disabled" role="link" aria-disabled="true" title="Paper coming soon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h6"/></svg>
+          <span>Paper</span>
+          <span class="btn-note">soon</span>
+        </span>
+      </div>
+    </div>
+
+    <div class="container hero-media">
+      <figure class="hero-figure">
+        <div class="video-frame hero-frame">
+          <video controls autoplay muted loop playsinline preload="metadata" poster="assets/videos/hero_quad_poster.jpg" aria-label="Teaser: four-way comparison of baseline, adatempo, mimicgen, and both on airbot-can">
+            <source src="assets/videos/hero_quad.mp4" type="video/mp4">
+            Teaser video coming soon: assets/videos/hero_quad.mp4
+          </video>
+        </div>
+        <figcaption class="hero-caption">
+          A 2 × 2 view of the four data arms on <code>airbot-can</code>: <strong>baseline</strong>, <strong>+adatempo</strong>, <strong>+mimicgen</strong>, and <strong>both</strong>.
+        </figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Overview -->
+    <section class="section" id="overview" aria-labelledby="overview-title">
+      <div class="container">
+        <header class="section-heading">
+          <p class="eyebrow">Overview</p>
+          <h2 id="overview-title">A closed loop from scripted demonstrations to evaluated policies</h2>
+        </header>
+
+        <div class="prose overview-prose">
+          <p>
+            Foundry is a simulation-only data flywheel for robot manipulation. A scripted MuJoCo expert generates demonstrations; every episode is replayed and certified by a frozen success judge, stored as a robomimic HDF5 dataset, and used to train behavior-cloning (BC) students that are evaluated in closed loop. This project asks a focused question: does controlled diversity during demonstration generation change what those students learn?
+          </p>
+          <p>
+            We add diversity along three complementary axes: <strong>rhythm</strong> (phase-relative tempo and dwell, after AdaTempo), <strong>motion pattern</strong> (segment-level recombination and path variation, after MimicGen), and <strong>end-effector pose</strong> (TCP, or tool-center-point, grasp candidates from a deployed GraspGenX service). Every episode keeps a fixed budget of 740 control steps (14.8&nbsp;s at 50&nbsp;Hz), so diversity changes how time and motion are spent, not the episode length. We evaluate a four-arm ablation on <code>airbot-can</code> &mdash; baseline, +adatempo, +mimicgen, and both &mdash; with 200 demonstrations, three BC students, and 50 held-out seeds per student.
+          </p>
+        </div>
+
+        <ol class="pipeline" aria-label="Data flywheel pipeline">
+          <li class="pipeline-step">
+            <span class="pipeline-index" aria-hidden="true">1</span>
+            <span class="pipeline-title">Scripted MuJoCo expert</span>
+            <span class="pipeline-note">Phase-scheduled, replayable demonstrations</span>
+          </li>
+          <li class="pipeline-step">
+            <span class="pipeline-index" aria-hidden="true">2</span>
+            <span class="pipeline-title">Replay + frozen judge</span>
+            <span class="pipeline-note">Exact replay check and certified success labels</span>
+          </li>
+          <li class="pipeline-step">
+            <span class="pipeline-index" aria-hidden="true">3</span>
+            <span class="pipeline-title">robomimic HDF5</span>
+            <span class="pipeline-note">Fixed-length 740-step training datasets</span>
+          </li>
+          <li class="pipeline-step">
+            <span class="pipeline-index" aria-hidden="true">4</span>
+            <span class="pipeline-title">BC student evaluation</span>
+            <span class="pipeline-note">Closed-loop rollouts on held-out seeds</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Method -->
+    <section class="section section-tinted" id="method" aria-labelledby="method-title">
+      <div class="container">
+        <header class="section-heading">
+          <p class="eyebrow">Method</p>
+          <h2 id="method-title">Three axes of demonstration diversity</h2>
+          <p class="section-lede">Sampled variants are deterministic per <code>(seed, attempt)</code> and recorded with the episode. Task, observations, actions, student recipe, and frozen judge stay fixed across arms.</p>
+        </header>
+
+        <div class="cards-grid">
+          <article class="card card-rhythm">
+            <div class="card-top">
+              <span class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h3l2.5-6 4 12 2.5-6H20"/></svg>
+              </span>
+              <span class="tag">adatempo</span>
+            </div>
+            <h3>Rhythm</h3>
+            <p>Applies AdaTempo-style phase alignment and relative-tempo consensus to a scripted phase schedule. Each phase draws a multiplier around its nominal duration: free phases vary within 0.70&ndash;1.40×, while contact phases use a tighter 0.85&ndash;1.15× range. A sampled dwell of 0&ndash;25 steps can hold the grasp stationary. Phase budgets are rescaled so the episode still totals exactly 740 control steps.</p>
+            <ul class="key-points">
+              <li>Phase-aligned sampling with relative tempo consensus</li>
+              <li>Free phases 0.70&ndash;1.40× · contact phases 0.85&ndash;1.15×</li>
+              <li>Optional 0&ndash;25 step dwell after grasp (pose and gripper held)</li>
+              <li>Total control steps unchanged</li>
+            </ul>
+          </article>
+
+          <article class="card card-motion">
+            <div class="card-top">
+              <span class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="18" r="2"/><circle cx="19" cy="6" r="2"/><path d="M7 18h4a3 3 0 0 0 3-3V9a3 3 0 0 1 3-3"/></svg>
+              </span>
+              <span class="tag tag-blue">mimicgen</span>
+            </div>
+            <h3>Motion patterns</h3>
+            <p>Follows MimicGen&rsquo;s segment-and-recombine recipe. Two parent motion patterns are sampled per episode; the grasp segment (approach, descend, close) comes from one parent and the transport segment (lift, transfer, lower, release, retreat, settle) from the other. Path patterns vary hover heights, approach offset, lift and transfer heights, and an optional lateral detour, while non-contact waypoints receive small clipped noise.</p>
+            <ul class="key-points">
+              <li>Separate grasp and transport parents, recombined per episode</li>
+              <li>Pre-grasp, lift, and transfer heights; approach offset; transfer detour</li>
+              <li>Non-contact waypoint noise: &sigma; = 2&nbsp;mm, clipped at 6&nbsp;mm</li>
+              <li>Grasp and place contact anchors stay fixed</li>
+              <li>Timing, gripper sequence, and 740-step total unchanged</li>
+            </ul>
+          </article>
+
+          <article class="card card-grasp">
+            <div class="card-top">
+              <span class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9l7-4 7 4-7 4-7-4Z"/><path d="M5 9v6l7 4 7-4V9"/><path d="M12 13v6"/></svg>
+              </span>
+              <span class="tag tag-pending">graspgenx · coming soon</span>
+            </div>
+            <h3>Grasp / end-effector pose</h3>
+            <p>Queries a GraspGenX service deployed on our lab30 server for candidate grasps on the AIRBOT G2 gripper. Proposals are converted from gripper-base pose to TCP pose, filtered by confidence, deduplicated, and reduced to a deterministic top-k set by farthest-point sampling. The service wrapper and sampling logic are implemented; end-to-end results are coming soon.</p>
+            <ul class="key-points">
+              <li>GraspGenX service on lab30 &rarr; candidate grasps for <code>airbot_g2</code></li>
+              <li>Gripper-base pose &rarr; TCP pose conversion</li>
+              <li>Confidence filter &rarr; deduplication &rarr; deterministic farthest-point top-k</li>
+              <li>Candidates still require IK, collision, and judge checks</li>
+              <li><span class="pending-text">Results coming soon &mdash; no evaluation numbers yet</span></li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="protocol" aria-label="Experimental protocol">
+          <div class="protocol-item">
+            <span class="protocol-label">Task</span>
+            <span class="protocol-value"><code>airbot-can</code> · AIRBOT Play + G2</span>
+          </div>
+          <div class="protocol-item">
+            <span class="protocol-label">Episode</span>
+            <span class="protocol-value">740 steps · 14.8 s @ 50 Hz</span>
+          </div>
+          <div class="protocol-item">
+            <span class="protocol-label">Data</span>
+            <span class="protocol-value">200 demos / arm · robomimic HDF5</span>
+          </div>
+          <div class="protocol-item">
+            <span class="protocol-label">Student eval</span>
+            <span class="protocol-value">3 BC seeds × 50 held-out seeds</span>
+          </div>
+          <div class="protocol-item">
+            <span class="protocol-label">Scoring</span>
+            <span class="protocol-value">Frozen judge · exact replay</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Results -->
+    <section class="section" id="results" aria-labelledby="results-title">
+      <div class="container">
+        <header class="section-heading">
+          <p class="eyebrow">Results</p>
+          <h2 id="results-title">Four-arm ablation on <code>airbot-can</code></h2>
+          <p class="section-lede">Three BC students per arm (training seeds 17, 29, 43), each evaluated on the same 50 held-out task seeds. Intervals are Wilson 95% CIs; differences use a paired bootstrap over the 150 matched (training seed × held-out seed) pairs with 10,000 resamples.</p>
+        </header>
+
+        <div class="results-block">
+          <div class="table-heading">
+            <h3>Student held-out success</h3>
+            <span class="table-note">Closed loop · frozen judge · 150 rollouts per arm</span>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th scope="col">Data arm</th>
+                  <th scope="col">Success</th>
+                  <th scope="col">Rate</th>
+                  <th scope="col">Wilson 95% CI</th>
+                  <th scope="col">Δ vs baseline (95% CI)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="is-baseline">
+                  <th scope="row"><span class="arm"><span class="arm-dot dot-baseline" aria-hidden="true"></span>baseline</span></th>
+                  <td class="num" data-label="Success">149 / 150</td>
+                  <td class="num strong" data-label="Rate">99.33%</td>
+                  <td class="num muted" data-label="Wilson 95% CI">[96.32, 99.88]</td>
+                  <td class="num muted" data-label="Δ vs baseline (95% CI)">&mdash;</td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="arm"><span class="arm-dot dot-rhythm" aria-hidden="true"></span>+adatempo</span></th>
+                  <td class="num" data-label="Success">145 / 150</td>
+                  <td class="num strong" data-label="Rate">96.67%</td>
+                  <td class="num muted" data-label="Wilson 95% CI">[92.43, 98.57]</td>
+                  <td class="num" data-label="Δ vs baseline (95% CI)">&minus;2.67 pp [&minus;6.00, 0.00]</td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="arm"><span class="arm-dot dot-motion" aria-hidden="true"></span>+mimicgen</span></th>
+                  <td class="num" data-label="Success">147 / 150</td>
+                  <td class="num strong" data-label="Rate">98.00%</td>
+                  <td class="num muted" data-label="Wilson 95% CI">[94.29, 99.32]</td>
+                  <td class="num" data-label="Δ vs baseline (95% CI)">&minus;1.33 pp [&minus;4.00, +1.33]</td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="arm"><span class="arm-dot dot-both" aria-hidden="true"></span>+both</span></th>
+                  <td class="num" data-label="Success">142 / 150</td>
+                  <td class="num strong" data-label="Rate">94.67%</td>
+                  <td class="num muted" data-label="Wilson 95% CI">[89.83, 97.27]</td>
+                  <td class="num" data-label="Δ vs baseline (95% CI)">&minus;4.67 pp [&minus;8.67, &minus;1.33]</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <details class="details">
+            <summary>Per-seed breakdown</summary>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Data arm</th>
+                    <th scope="col">Student seed 17</th>
+                    <th scope="col">Student seed 29</th>
+                    <th scope="col">Student seed 43</th>
+                    <th scope="col">Pooled</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row"><span class="arm"><span class="arm-dot dot-baseline" aria-hidden="true"></span>baseline</span></th>
+                    <td class="num" data-label="Student seed 17">50 / 50</td>
+                    <td class="num" data-label="Student seed 29">50 / 50</td>
+                    <td class="num" data-label="Student seed 43">49 / 50</td>
+                    <td class="num strong" data-label="Pooled">149 / 150</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><span class="arm"><span class="arm-dot dot-rhythm" aria-hidden="true"></span>+adatempo</span></th>
+                    <td class="num" data-label="Student seed 17">50 / 50</td>
+                    <td class="num" data-label="Student seed 29">46 / 50</td>
+                    <td class="num" data-label="Student seed 43">49 / 50</td>
+                    <td class="num strong" data-label="Pooled">145 / 150</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><span class="arm"><span class="arm-dot dot-motion" aria-hidden="true"></span>+mimicgen</span></th>
+                    <td class="num" data-label="Student seed 17">50 / 50</td>
+                    <td class="num" data-label="Student seed 29">47 / 50</td>
+                    <td class="num" data-label="Student seed 43">50 / 50</td>
+                    <td class="num strong" data-label="Pooled">147 / 150</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><span class="arm"><span class="arm-dot dot-both" aria-hidden="true"></span>+both</span></th>
+                    <td class="num" data-label="Student seed 17">49 / 50</td>
+                    <td class="num" data-label="Student seed 29">44 / 50</td>
+                    <td class="num" data-label="Student seed 43">49 / 50</td>
+                    <td class="num strong" data-label="Pooled">142 / 150</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </details>
+        </div>
+
+        <div class="results-block">
+          <div class="table-heading">
+            <h3>Data-side diagnostics</h3>
+            <span class="table-note">200 demonstrations per arm</span>
+          </div>
+
+          <div class="fact-row">
+            <div class="fact">
+              <span class="fact-value">200 / 200</span>
+              <span class="fact-label">demonstrations retained per arm</span>
+            </div>
+            <div class="fact">
+              <span class="fact-value">0.0</span>
+              <span class="fact-label">maximum exact-replay error</span>
+            </div>
+            <div class="fact">
+              <span class="fact-value">100%</span>
+              <span class="fact-label">judge-certified after retries</span>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th scope="col">Data arm</th>
+                  <th scope="col">First-attempt pass</th>
+                  <th scope="col">Mean attempts</th>
+                  <th scope="col">TCP deviation vs baseline (median)</th>
+                  <th scope="col">Phase-step std (mean)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="is-baseline">
+                  <th scope="row"><span class="arm"><span class="arm-dot dot-baseline" aria-hidden="true"></span>baseline</span></th>
+                  <td class="num" data-label="First-attempt pass">100.0%</td>
+                  <td class="num" data-label="Mean attempts">1.00</td>
+                  <td class="num" data-label="TCP deviation vs baseline (median)">0.00 cm</td>
+                  <td class="num" data-label="Phase-step std (mean)">0.00 steps</td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="arm"><span class="arm-dot dot-rhythm" aria-hidden="true"></span>+adatempo</span></th>
+                  <td class="num" data-label="First-attempt pass">100.0%</td>
+                  <td class="num" data-label="Mean attempts">1.00</td>
+                  <td class="num" data-label="TCP deviation vs baseline (median)">1.10 cm</td>
+                  <td class="num" data-label="Phase-step std (mean)">11.32 steps</td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="arm"><span class="arm-dot dot-motion" aria-hidden="true"></span>+mimicgen</span></th>
+                  <td class="num" data-label="First-attempt pass">95.5%</td>
+                  <td class="num" data-label="Mean attempts">1.04</td>
+                  <td class="num" data-label="TCP deviation vs baseline (median)">2.23 cm</td>
+                  <td class="num" data-label="Phase-step std (mean)">0.00 steps</td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="arm"><span class="arm-dot dot-both" aria-hidden="true"></span>+both</span></th>
+                  <td class="num" data-label="First-attempt pass">95.5%</td>
+                  <td class="num" data-label="Mean attempts">1.04</td>
+                  <td class="num" data-label="TCP deviation vs baseline (median)">2.86 cm</td>
+                  <td class="num" data-label="Phase-step std (mean)">11.33 steps</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-caption">TCP deviation is the per-seed median L2 difference from the baseline end-effector trajectory. Phase-step std is the cross-episode standard deviation of phase step counts, averaged over phases. First-attempt pass is measured before any retry; failed attempts are re-sampled with the same rules until a variant passes replay and the frozen judge.</p>
+        </div>
+
+        <aside class="readout" aria-label="Interpretation">
+          <p class="readout-label">Interpretation</p>
+          <p>The baseline is already near ceiling at 99.33%, so this ablation does not show a held-out success gain from diversity, and the <code>+both</code> arm is lower (94.67%; paired 95% CI excludes zero). All arms remain above 94%, while the diagnostics confirm that tempo and path variation were applied as intended. Tempo-perturbation and distribution-shift evaluations, together with the GraspGenX arm, are still in progress.</p>
+        </aside>
+
+        <p class="fineprint">Student recipe (identical across arms): three-layer 128-unit SiLU MLP, 12,000 updates, batch size 512, Adam with cosine learning rate from 1e-3 to 1e-4, final checkpoint without model selection. All evaluation rollouts are 740 steps, closed loop, and scored by the frozen <code>airbot-can</code> judge.</p>
+      </div>
+    </section>
+
+    <!-- Videos -->
+    <section class="section section-tinted" id="videos" aria-labelledby="videos-title">
+      <div class="container">
+        <header class="section-heading">
+          <p class="eyebrow">Videos</p>
+          <h2 id="videos-title">What the diversity axes look like</h2>
+          <p class="section-lede">All clips are from <code>airbot-can</code>. Side-by-side comparisons share the same scenario seed, so the visible differences come from the sampled diversity rather than the reset.</p>
+        </header>
+
+        <figure class="video-card featured">
+          <div class="video-frame">
+            <video controls muted loop playsinline preload="metadata" poster="assets/videos/hero_quad_poster.jpg">
+              <source src="assets/videos/hero_quad.mp4" type="video/mp4">
+              Video coming soon: assets/videos/hero_quad.mp4
+            </video>
+          </div>
+          <figcaption class="video-caption">
+            <div class="caption-head">
+              <span class="tag tag-both">2 × 2</span>
+              <h3>Four arms, one grid</h3>
+            </div>
+            <p>Baseline, +adatempo, +mimicgen, and both, shown in the same 2 × 2 layout for direct comparison.</p>
+            <p class="video-meta" data-video-id="hero_quad" data-video-meta hidden></p>
+          </figcaption>
+        </figure>
+
+        <div class="video-grid video-grid-2">
+          <figure class="video-card wide video-tempo">
+            <div class="video-frame">
+              <video controls muted loop playsinline preload="metadata" poster="assets/videos/baseline_vs_adatempo_poster.jpg">
+                <source src="assets/videos/baseline_vs_adatempo.mp4" type="video/mp4">
+                Video coming soon: assets/videos/baseline_vs_adatempo.mp4
+              </video>
+            </div>
+            <figcaption class="video-caption">
+              <div class="caption-head">
+                <span class="tag">rhythm</span>
+                <h3>Same seed, different tempo</h3>
+              </div>
+              <p>Baseline versus +adatempo side by side, with a phase timeline marking where the two demonstrations differ in tempo.</p>
+              <p class="video-meta" data-video-id="baseline_vs_adatempo" data-video-meta hidden></p>
+            </figcaption>
+          </figure>
+
+          <figure class="video-card wide video-path">
+            <div class="video-frame">
+              <video controls muted loop playsinline preload="metadata" poster="assets/videos/baseline_vs_mimicgen_poster.jpg">
+                <source src="assets/videos/baseline_vs_mimicgen.mp4" type="video/mp4">
+                Video coming soon: assets/videos/baseline_vs_mimicgen.mp4
+              </video>
+            </div>
+            <figcaption class="video-caption">
+              <div class="caption-head">
+                <span class="tag tag-blue">motion patterns</span>
+                <h3>Same seed, different legal paths</h3>
+              </div>
+              <p>Baseline versus +mimicgen side by side: the reset and task are identical, while the grasp and transport paths differ.</p>
+              <p class="video-meta" data-video-id="baseline_vs_mimicgen" data-video-meta hidden></p>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="subsection-head">
+          <h3>Individual runs</h3>
+          <p>One episode from each arm of the ablation.</p>
+        </div>
+
+        <div class="video-grid video-grid-arms">
+          <figure class="video-card">
+            <div class="video-frame">
+              <video controls muted loop playsinline preload="metadata" poster="assets/videos/arm_baseline_poster.jpg">
+                <source src="assets/videos/arm_baseline.mp4" type="video/mp4">
+                Video coming soon: assets/videos/arm_baseline.mp4
+              </video>
+            </div>
+            <figcaption class="video-caption">
+              <div class="caption-head">
+                <span class="tag tag-neutral">baseline</span>
+                <h3>Nominal expert</h3>
+              </div>
+              <p>The unmodified scripted MuJoCo expert demonstration for the task.</p>
+              <p class="video-meta" data-video-id="arm_baseline" data-video-meta hidden></p>
+            </figcaption>
+          </figure>
+
+          <figure class="video-card">
+            <div class="video-frame">
+              <video controls muted loop playsinline preload="metadata" poster="assets/videos/arm_adatempo_poster.jpg">
+                <source src="assets/videos/arm_adatempo.mp4" type="video/mp4">
+                Video coming soon: assets/videos/arm_adatempo.mp4
+              </video>
+            </div>
+            <figcaption class="video-caption">
+              <div class="caption-head">
+                <span class="tag">+adatempo</span>
+                <h3>Rhythm-only arm</h3>
+              </div>
+              <p>Phase durations are resampled within the free and contact tempo ranges, with an optional stationary dwell.</p>
+              <p class="video-meta" data-video-id="arm_adatempo" data-video-meta hidden></p>
+            </figcaption>
+          </figure>
+
+          <figure class="video-card">
+            <div class="video-frame">
+              <video controls muted loop playsinline preload="metadata" poster="assets/videos/arm_mimicgen_poster.jpg">
+                <source src="assets/videos/arm_mimicgen.mp4" type="video/mp4">
+                Video coming soon: assets/videos/arm_mimicgen.mp4
+              </video>
+            </div>
+            <figcaption class="video-caption">
+              <div class="caption-head">
+                <span class="tag tag-blue">+mimicgen</span>
+                <h3>Motion-only arm</h3>
+              </div>
+              <p>Grasp and transport segments come from separate parents, with varied heights, offsets, detours, and non-contact noise.</p>
+              <p class="video-meta" data-video-id="arm_mimicgen" data-video-meta hidden></p>
+            </figcaption>
+          </figure>
+
+          <figure class="video-card">
+            <div class="video-frame">
+              <video controls muted loop playsinline preload="metadata" poster="assets/videos/arm_both_poster.jpg">
+                <source src="assets/videos/arm_both.mp4" type="video/mp4">
+                Video coming soon: assets/videos/arm_both.mp4
+              </video>
+            </div>
+            <figcaption class="video-caption">
+              <div class="caption-head">
+                <span class="tag tag-both">+both</span>
+                <h3>Combined arm</h3>
+              </div>
+              <p>MimicGen motion patterns are retimed by adatempo, still within the same 740-step episode budget.</p>
+              <p class="video-meta" data-video-id="arm_both" data-video-meta hidden></p>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="graspgenx-panel">
+          <div class="graspgenx-head">
+            <span class="tag tag-pending">graspgenx · coming soon</span>
+            <h3>Grasp / end-effector pose videos</h3>
+            <p>Reserved for <code>graspgenx_*.mp4</code> clips: candidate TCP grasp poses proposed by the GraspGenX service and the resulting closed-loop evaluation. These slots will be filled once the evaluation is complete.</p>
+          </div>
+          <div class="video-grid video-grid-2">
+            <div class="video-frame is-placeholder" role="img" aria-label="GraspGenX video slot, coming soon">
+              <div class="video-missing">
+                <span class="video-missing-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11.14-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14Z"/></svg></span>
+                <strong>GraspGenX clip coming soon</strong>
+                <span class="video-missing-file">graspgenx_*.mp4</span>
+              </div>
+            </div>
+            <div class="video-frame is-placeholder" role="img" aria-label="GraspGenX video slot, coming soon">
+              <div class="video-missing">
+                <span class="video-missing-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11.14-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14Z"/></svg></span>
+                <strong>GraspGenX clip coming soon</strong>
+                <span class="video-missing-file">graspgenx_*.mp4</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BibTeX -->
+    <section class="section" id="bibtex" aria-labelledby="bibtex-title">
+      <div class="container narrow">
+        <header class="section-heading">
+          <p class="eyebrow">Citation</p>
+          <h2 id="bibtex-title">BibTeX</h2>
+          <p class="section-lede">Paper and formal citation details are coming soon. This placeholder will be updated when a preprint is available.</p>
+        </header>
+
+        <div class="bibtex-card">
+          <button class="copy-btn" type="button" data-copy-target="bibtex-code">Copy</button>
+          <pre id="bibtex-code"><code>@misc{foundry2026diversity,
+  title        = {Foundry: A Diversity-Aware Data Flywheel for Robot Manipulation},
+  author       = {Wang, Ziheng and Zhang, Ao and Li, Ziming and Shi, Fan},
+  year         = {2026},
+  howpublished = {\url{https://github.com/Marcoskk7/robotics-antigravity-plugin}},
+  note         = {Project page; paper coming soon}
+}</code></pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p><strong>Foundry</strong> · National University of Singapore</p>
+      <p>Layout inspired by the <a href="https://mimicgen.github.io/" target="_blank" rel="noopener noreferrer">MimicGen project page</a>.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
