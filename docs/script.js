@@ -266,6 +266,81 @@
     });
   }
 
+  /* Play every video by default: autoplay the ones on screen, pause
+     off-screen ones to save decoders, and keep a viewer's own pause sticky. */
+  function initAutoplayVideos() {
+    if (prefersReducedMotion()) return;
+    const videos = Array.from(document.querySelectorAll("video"));
+    if (!videos.length) return;
+
+    const userPaused = new WeakSet();
+    const autoPaused = new WeakSet();
+
+    function start(video) {
+      if (userPaused.has(video)) return;
+      autoPaused.delete(video);
+      const p = video.play();
+      if (p && typeof p.catch === "function") p.catch(() => {});
+    }
+
+    function stop(video) {
+      autoPaused.add(video);
+      if (!video.paused) video.pause();
+    }
+
+    function onScreen(video) {
+      const rect = video.getBoundingClientRect();
+      if (rect.width <= 0 || rect.height <= 0) return false;
+      const vh = window.innerHeight || document.documentElement.clientHeight || 0;
+      const vw = window.innerWidth || document.documentElement.clientWidth || 0;
+      return rect.bottom > 0 && rect.top < vh && rect.right > 0 && rect.left < vw;
+    }
+
+    videos.forEach((video) => {
+      video.addEventListener("play", () => {
+        userPaused.delete(video);
+        autoPaused.delete(video);
+      });
+      video.addEventListener("pause", () => {
+        if (!autoPaused.has(video) && !video.ended) userPaused.add(video);
+        autoPaused.delete(video);
+      });
+      /* Control-less tiles (asset wall) toggle on click like a native player. */
+      if (!video.hasAttribute("controls")) {
+        video.addEventListener("click", () => {
+          if (video.paused) {
+            userPaused.delete(video);
+            start(video);
+          } else {
+            autoPaused.delete(video);
+            video.pause();
+          }
+        });
+      }
+    });
+
+    if (!("IntersectionObserver" in window)) {
+      videos.forEach(start);
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) start(entry.target);
+          else stop(entry.target);
+        });
+      },
+      { rootMargin: "120px 0px", threshold: 0.01 }
+    );
+
+    videos.forEach((video) => {
+      observer.observe(video);
+      if (!onScreen(video)) stop(video);
+      else start(video);
+    });
+  }
+
   /* Respect reduced-motion preferences: keep autoplaying videos paused. */
   function initMotionPreference() {
     if (!prefersReducedMotion()) return;
@@ -310,5 +385,6 @@
   initCopyButton();
   initManifest();
   initMotionPreference();
+  initAutoplayVideos();
   initSceneWall();
 })();
