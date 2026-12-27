@@ -3485,6 +3485,11 @@ code {
   text-overflow: ellipsis;
 }
 
+.scene-prompt .prompt-label {
+  color: var(--ink-soft);
+  font-weight: 600;
+}
+
 .scene-videos {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
