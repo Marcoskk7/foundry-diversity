@@ -135,10 +135,10 @@
       "duration_s": 7.4,
       "width": 480,
       "height": 360,
-      "bytes": 81939,
-      "poster_bytes": 23107,
+      "bytes": 89424,
+      "poster_bytes": 28895,
       "video_crf": 30,
-      "poster_quality": 82,
+      "poster_quality": 78,
       "poster_subsampling": 0,
       "hud": [
         "AdaTempo ×0.78–1.23",
@@ -248,10 +248,10 @@
       "duration_s": 7.4,
       "width": 480,
       "height": 360,
-      "bytes": 82584,
-      "poster_bytes": 22838,
+      "bytes": 90070,
+      "poster_bytes": 28632,
       "video_crf": 30,
-      "poster_quality": 82,
+      "poster_quality": 78,
       "poster_subsampling": 0,
       "hud": [
         "AdaTempo ×0.70–1.21",
@@ -361,10 +361,10 @@
       "duration_s": 7.4,
       "width": 480,
       "height": 360,
-      "bytes": 83647,
-      "poster_bytes": 23159,
+      "bytes": 92560,
+      "poster_bytes": 28767,
       "video_crf": 30,
-      "poster_quality": 82,
+      "poster_quality": 78,
       "poster_subsampling": 0,
       "hud": [
         "AdaTempo ×0.81–1.19",
@@ -474,10 +474,10 @@
       "duration_s": 7.4,
       "width": 480,
       "height": 360,
-      "bytes": 82580,
-      "poster_bytes": 22490,
+      "bytes": 90253,
+      "poster_bytes": 28225,
       "video_crf": 30,
-      "poster_quality": 82,
+      "poster_quality": 78,
       "poster_subsampling": 0,
       "hud": [
         "AdaTempo ×0.77–1.24",
@@ -587,10 +587,10 @@
       "duration_s": 7.4,
       "width": 480,
       "height": 360,
-      "bytes": 82803,
-      "poster_bytes": 23104,
+      "bytes": 90523,
+      "poster_bytes": 28549,
       "video_crf": 30,
-      "poster_quality": 82,
+      "poster_quality": 78,
       "poster_subsampling": 0,
       "hud": [
         "AdaTempo ×0.77–1.30",
@@ -775,6 +775,6 @@
       }
     }
   },
-  "rendered_at": "2026-12-27T10:33:37+00:00",
-  "render_seconds": 30.02
+  "rendered_at": "2027-01-01T18:20:37+00:00",
+  "render_seconds": 404.8
 }

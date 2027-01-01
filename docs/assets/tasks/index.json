@@ -1,6 +1,6 @@
 {
   "schema": "foundry.showcase.tasks.v1",
-  "generated_at": "2026-12-27T10:35:11+00:00",
+  "generated_at": "2027-01-01T19:33:52+00:00",
   "fps": 25,
   "width": 480,
   "height": 360,
@@ -503,7 +503,7 @@
           }
         }
       },
-      "total_bytes": 526554
+      "total_bytes": 591011
     },
     {
       "id": "food_beverage_boxedDrink_a01",
@@ -1000,7 +1000,7 @@
           }
         }
       },
-      "total_bytes": 528251
+      "total_bytes": 595898
     },
     {
       "id": "food_beverage_boxedDrink_b01",
@@ -1497,7 +1497,7 @@
           }
         }
       },
-      "total_bytes": 526762
+      "total_bytes": 599253
     },
     {
       "id": "food_beverage_boxedDrink_c01",
@@ -1994,7 +1994,7 @@
           }
         }
       },
-      "total_bytes": 521748
+      "total_bytes": 594915
     },
     {
       "id": "food_beverage_boxedDrink_e01",
@@ -2491,7 +2491,7 @@
           }
         }
       },
-      "total_bytes": 518378
+      "total_bytes": 593232
     },
     {
       "id": "food_beverage_can_b01",
@@ -2988,7 +2988,7 @@
           }
         }
       },
-      "total_bytes": 523489
+      "total_bytes": 597520
     },
     {
       "id": "food_beverage_can_c01",
@@ -3485,7 +3485,7 @@
           }
         }
       },
-      "total_bytes": 523818
+      "total_bytes": 608524
     },
     {
       "id": "food_beverage_can_d01",
@@ -3982,7 +3982,7 @@
           }
         }
       },
-      "total_bytes": 523246
+      "total_bytes": 597331
     },
     {
       "id": "food_beverage_can_e01",
@@ -4479,7 +4479,7 @@
           }
         }
       },
-      "total_bytes": 527039
+      "total_bytes": 594798
     },
     {
       "id": "food_beverage_can_g01",
@@ -4976,7 +4976,7 @@
           }
         }
       },
-      "total_bytes": 533286
+      "total_bytes": 596737
     },
     {
       "id": "food_beverage_can_h01",
@@ -5473,7 +5473,7 @@
           }
         }
       },
-      "total_bytes": 526140
+      "total_bytes": 597560
     },
     {
       "id": "food_beverage_can_i01",
@@ -5970,7 +5970,7 @@
           }
         }
       },
-      "total_bytes": 518368
+      "total_bytes": 592722
     },
     {
       "id": "food_beverage_can_k01",
@@ -6467,7 +6467,7 @@
           }
         }
       },
-      "total_bytes": 520061
+      "total_bytes": 592364
     },
     {
       "id": "food_beverage_can_l01",
@@ -6964,7 +6964,7 @@
           }
         }
       },
-      "total_bytes": 526713
+      "total_bytes": 595168
     },
     {
       "id": "food_beverage_can_m01",
@@ -7461,7 +7461,7 @@
           }
         }
       },
-      "total_bytes": 534939
+      "total_bytes": 597016
     },
     {
       "id": "food_beverage_can_n01",
@@ -7958,7 +7958,7 @@
           }
         }
       },
-      "total_bytes": 527267
+      "total_bytes": 594960
     },
     {
       "id": "food_can_tomatoSoup_a01",
@@ -8455,7 +8455,7 @@
           }
         }
       },
-      "total_bytes": 533169
+      "total_bytes": 597893
     },
     {
       "id": "food_produce_apple_b01",
@@ -8952,7 +8952,7 @@
           }
         }
       },
-      "total_bytes": 512596
+      "total_bytes": 590297
     },
     {
       "id": "food_produce_apple_d01",
@@ -9449,7 +9449,7 @@
           }
         }
       },
-      "total_bytes": 513717
+      "total_bytes": 586925
     },
     {
       "id": "food_produce_apple_g01",
@@ -9946,7 +9946,7 @@
           }
         }
       },
-      "total_bytes": 518639
+      "total_bytes": 588886
     },
     {
       "id": "food_produce_tangerine_a01",
@@ -10443,7 +10443,7 @@
           }
         }
       },
-      "total_bytes": 523397
+      "total_bytes": 592824
     },
     {
       "id": "food_produce_tangerine_b01",
@@ -10940,7 +10940,7 @@
           }
         }
       },
-      "total_bytes": 516021
+      "total_bytes": 593453
     },
     {
       "id": "food_produce_tangerine_c01",
@@ -11437,7 +11437,7 @@
           }
         }
       },
-      "total_bytes": 512219
+      "total_bytes": 590508
     },
     {
       "id": "food_produce_tomato_c01",
@@ -11934,7 +11934,7 @@
           }
         }
       },
-      "total_bytes": 514870
+      "total_bytes": 592442
     },
     {
       "id": "food_produce_tomato_d01",
@@ -12431,7 +12431,7 @@
           }
         }
       },
-      "total_bytes": 513743
+      "total_bytes": 592249
     },
     {
       "id": "handTool_socket_13_16in_a01",
@@ -12928,7 +12928,7 @@
           }
         }
       },
-      "total_bytes": 517716
+      "total_bytes": 600532
     },
     {
       "id": "handTool_socket_1_2in_a01",
@@ -13425,7 +13425,7 @@
           }
         }
       },
-      "total_bytes": 519694
+      "total_bytes": 598268
     },
     {
       "id": "handTool_socket_5_16in_a01",
@@ -13922,7 +13922,7 @@
           }
         }
       },
-      "total_bytes": 524269
+      "total_bytes": 600300
     },
     {
       "id": "handTool_socket_7_16in_b01",
@@ -14419,7 +14419,7 @@
           }
         }
       },
-      "total_bytes": 521733
+      "total_bytes": 600578
     },
     {
       "id": "handTool_socket_9_16in_a01",
@@ -14916,7 +14916,7 @@
           }
         }
       },
-      "total_bytes": 524740
+      "total_bytes": 596260
     },
     {
       "id": "hardware_bolt_m04_loose_a01",
@@ -15413,7 +15413,7 @@
           }
         }
       },
-      "total_bytes": 524841
+      "total_bytes": 606256
     },
     {
       "id": "hardware_bolt_m04_tight_a01",
@@ -15910,7 +15910,7 @@
           }
         }
       },
-      "total_bytes": 526600
+      "total_bytes": 609017
     },
     {
       "id": "hardware_gear_medium_a02",
@@ -16407,7 +16407,7 @@
           }
         }
       },
-      "total_bytes": 522359
+      "total_bytes": 597541
     },
     {
       "id": "paint_container_bottle_blue_a01",
@@ -16904,7 +16904,7 @@
           }
         }
       },
-      "total_bytes": 521547
+      "total_bytes": 597594
     },
     {
       "id": "toy_marble_a01",
@@ -17401,7 +17401,7 @@
           }
         }
       },
-      "total_bytes": 512611
+      "total_bytes": 592589
     }
   ],
   "videos": [

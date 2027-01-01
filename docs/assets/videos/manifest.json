@@ -140,7 +140,7 @@
       "distinct_episodes": true,
       "scenes": 27,
       "crf": 18,
-      "bytes": 5711152,
+      "bytes": 7143997,
       "has_audio": true,
       "music": "Launch Event"
     }
